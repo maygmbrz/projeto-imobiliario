@@ -2,6 +2,9 @@
 
 A relational database and RESTful API solution developed to structure, query, and analyze property and payment records for a real estate management company. Developed as an academic project for the Systems Analysis and Development degree at **Universidade do Vale do Itajaí (UNIVALI)**.
 
+**Video Walkthrough** 
+Watch a complete demonstration of the application running locally and its main features on YouTube: https://youtu.be/MWSFRFZ3BzM
+
 *(Note: The full project report included in this repository is written in Portuguese.)*
 
 ## Database & SQL Highlights
